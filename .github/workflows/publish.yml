@@ -3,6 +3,7 @@ name: Build & Publish to Dynamis Latest
 on:
   release:
     types: [released]
+  workflow_dispatch:
 
 jobs:
   Build:
